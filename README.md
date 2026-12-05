@@ -116,7 +116,7 @@ Each segment is one ASCII character, which keeps the windows easy to read. `ipa(
 
 So /kudɾ-i-äː-n/ is written `kudriAn`, and the mediocausative /tiɳ-p-in-t͡ʃ-t-äː-n/ is `tiHpiZctAn`.
 
-## What it doesn't model
+## What it cannot not model
 
 - **The drutam:** it has no timing slot, so its sandhi happens before the cascade. The test forms are written with the result already in place.
 - **The listed verbs:** the three verbs whose negatives the paper lists (‘see’, ‘get up’, ‘come’; Table 18).
