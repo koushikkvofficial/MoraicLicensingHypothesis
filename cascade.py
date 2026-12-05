@@ -14,21 +14,21 @@ Optional rules (1c before a consonant, the sonorant coda in rule 4) return every
 option. Nothing filters the outputs afterwards.
 
 Features follow Hayes (2009). Rules pick out and change segments by their features
-(has, change, take_place, copy_quality) rather than by listing symbols.
+(has, change, take_place, copy_quality) rather than by simply listing symbols.
 
-Alphabet: one ASCII character per segment, so each window is easy to read.
+Alphabet: one ASCII character per segment such that each window is easy to read.
 ipa() converts a string to IPA.
 
     consonants   p b t d k g m n l r(ɾ) w j s
                  T ʈ   D ɖ   H ɳ   G ŋ   c t͡ʃ   J d͡ʒ
-                 K kː  Q dː  P pː          geminates: one symbol, two timing slots
+                 K kː  Q dː  P pː          geminates: one symbol and two timing slots
                  N n̠   R ɾ̠   L l̠           place linked to the next consonant
                  x t̚   reducible first half of /wɐt̚t͡ʃ/, /it̚t͡ʃ/, /tet̚t͡ʃ/
                  q t̚   non-reducible (/ɡit̚t͡ʃ/ ...)
                  Z     the nasal of the mediative /-in-t͡ʃ/ (rule 2 can delete it),
                  z     the same nasal once linked
     vowels       i u e o a(ɐ)    A äː  E eː  W uː  I iː  O oː
-                 @     uₐ, the inserted nucleus: one mora, no vowel features yet
+                 @     uₐ is the unspecified anaptyctic vowel of one mora weight
 
 Run `python cascade.py kudrtAn` to see a derivation.
 """
